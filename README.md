@@ -30,4 +30,4 @@ The tool also supports command-line integration, enabling remote or automated co
 
 From a security standpoint, profiles can be protected to prevent unauthorized modification. This is useful in controlled environments where only predefined configurations should be applied. Logging and status feedback provide visibility into applied changes, which aids in troubleshooting.
 
-Overall, these advanced features transform NetSetMan from a simple profile switcher into a flexible automation tool capable of handling dynamic and policy-driven network configuration tasks.
+Overall, these advanced capabilities turn NetSetMan from a basic network profile switcher into a versatile automation solution for managing dynamic and policy-based network configurations.
