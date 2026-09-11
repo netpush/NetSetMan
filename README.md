@@ -1,5 +1,8 @@
 # NetSetMan
 
+Download latest version from Releases:       
+https://github.com/netsynx/NetSetMan/releases/tag/v5.4.0
+
 ## Introduction
 
 NetSetMan is a network configuration management utility designed for environments where devices frequently switch between different network contexts. It allows administrators and advanced users to define multiple network profiles and apply them instantly without manual reconfiguration. Each profile encapsulates a set of parameters such as IP address, subnet mask, default gateway, DNS servers, Wi-Fi settings, and additional system-level configurations.
@@ -30,4 +33,4 @@ The tool also supports command-line integration, enabling remote or automated co
 
 From a security standpoint, profiles can be protected to prevent unauthorized modification. This is useful in controlled environments where only predefined configurations should be applied. Logging and status feedback provide visibility into applied changes, which aids in troubleshooting.
 
-Overall, these advanced capabilities turn NetSetMan from a basic network profile switcher into a versatile automation solution for managing dynamic and policy-based network configurations.
+These advanced features elevate NetSetMan beyond simple profile switching, making it a flexible tool for automating complex and policy-based network configuration tasks.
